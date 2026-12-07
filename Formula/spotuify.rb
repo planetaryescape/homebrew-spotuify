@@ -1,7 +1,7 @@
 class Spotuify < Formula
   desc "Keyboard-native Spotify TUI, CLI, and daemon"
   homepage "https://github.com/planetaryescape/spotuify"
-  version "0.1.124"
+  version "0.1.125"
   license "MIT"
 
   on_macos do
@@ -9,17 +9,17 @@ class Spotuify < Formula
 
     if Hardware::CPU.arm?
       url "https://github.com/planetaryescape/spotuify/releases/download/v#{version}/spotuify-v#{version}-macos-aarch64.tar.gz"
-      sha256 "25e772cc263fa761cc443ce4061daffe16f0f1fb4b450e7713ec503d89aa11c2"
+      sha256 "aa2666955111f92cc47a79abd714a6a56e64360b66c169b85054f0479f8eae1e"
     else
       url "https://github.com/planetaryescape/spotuify/releases/download/v#{version}/spotuify-v#{version}-macos-x86_64.tar.gz"
-      sha256 "29ad5c39f24e210ce0615ab6cc410823e832b698b96490b2fbe998eff1bb45d5"
+      sha256 "c38b9b1304cd6618c9a88c5a491bd8706148eecfe46341758c5885d287e1f68c"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/planetaryescape/spotuify/releases/download/v#{version}/spotuify-v#{version}-linux-x86_64.tar.gz"
-      sha256 "13cbf067393c337bfc5aca3c0bdcb69d9e22075a031a1eda8e58c11610d8d97d"
+      sha256 "76146baf390cb75087f840e5c5b771741e0d4fd441ec324a3ca45019a3fcbdcf"
     end
   end
 
